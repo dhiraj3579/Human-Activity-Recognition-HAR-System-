@@ -1,0 +1,7 @@
+{
+  "name": "ActiVision-AI",
+  "description": "Real-time human activity recognition system using the webcam and Gemini Vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
